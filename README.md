@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hey there 👋
 
-<!--
-**swaroop05v/swaroop05v** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Swaroop
 
-Here are some ideas to get you started:
+💻 CS Undergraduate @ Bangalore,India.
+🚀 Building AI + Full Stack projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🔭 Working on: AI systems & real-time apps
+* 🌱 Learning: AI + backend systems through hands-on projects +  ML
+* 🧠 Projects: Guardian AI, Quarter CA, Attendance Predictor
+* 🤝 Open to: Collaborations & hackathons
+* 📫 Reach me: [swaroop05.bv@gmail.com](mailto:swaroop05.bv@gmail.com)
+
+⚡ Hobbies: Basketball, chess, and learning music 🎵
